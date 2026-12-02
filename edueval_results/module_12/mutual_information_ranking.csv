@@ -1,0 +1,15 @@
+feature,mutual_information_score
+mean_assessment_score,0.6193513936915713
+academic_average,0.39049747684015523
+highest_assessment_score,0.2705774875241125
+lowest_assessment_score,0.2691218934649249
+participation_score,0.13248510933346758
+concept_score,0.12302124678056359
+engagement_score,0.10855943175018146
+quiz_score,0.07538366585044454
+concept_deviation,0.04769729425310176
+assessment_score_std,0.04495253963888857
+quiz_deviation,0.007134136440062111
+assignment_score,0.004573714287730901
+score_range,0.0
+assignment_deviation,0.0

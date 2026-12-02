@@ -1,0 +1,10 @@
+{
+    "root_endpoint": 200,
+    "health_endpoint": 200,
+    "evaluation_endpoint": 200,
+    "prediction_endpoint": 200,
+    "summary_endpoint": 200,
+    "model_information_endpoint": 200,
+    "invalid_score_validation": 422,
+    "invalid_weight_validation": 422
+}

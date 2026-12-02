@@ -1,0 +1,58 @@
+{
+    "module": 17,
+    "title": "FastAPI Integration and Model Serving",
+    "framework": "FastAPI",
+    "model": "Linear Regression",
+    "target": "simulated_future_score",
+    "api_testing_method": "FastAPI TestClient",
+    "public_deployment": false,
+    "endpoints": [
+        {
+            "method": "GET",
+            "path": "/",
+            "purpose": "Application information"
+        },
+        {
+            "method": "GET",
+            "path": "/health",
+            "purpose": "Application health check"
+        },
+        {
+            "method": "POST",
+            "path": "/evaluate",
+            "purpose": "Weighted student assessment scoring"
+        },
+        {
+            "method": "POST",
+            "path": "/predict",
+            "purpose": "Synthetic future-score prediction"
+        },
+        {
+            "method": "GET",
+            "path": "/data/summary",
+            "purpose": "Assessment dataset summary"
+        },
+        {
+            "method": "GET",
+            "path": "/model/info",
+            "purpose": "Trained model information"
+        }
+    ],
+    "test_results": {
+        "root_endpoint": 200,
+        "health_endpoint": 200,
+        "evaluation_endpoint": 200,
+        "prediction_endpoint": 200,
+        "summary_endpoint": 200,
+        "model_information_endpoint": 200,
+        "invalid_score_validation": 422,
+        "invalid_weight_validation": 422
+    },
+    "limitations": [
+        "The prediction model was trained on synthetic data.",
+        "The API is tested locally inside the notebook.",
+        "No authentication or authorization is implemented.",
+        "No persistent database integration is implemented.",
+        "The prototype is not production-ready."
+    ]
+}

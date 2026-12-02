@@ -1,0 +1,117 @@
+{
+    "module": 16,
+    "title": "Student Simulation Engine and Monte Carlo Experiments",
+    "simulation_type": "Synthetic agent-based simulation",
+    "number_of_virtual_students": 1000,
+    "number_of_monte_carlo_runs": 100,
+    "scoring_scenarios": {
+        "Equal Weight": {
+            "quiz_score": 0.25,
+            "assignment_score": 0.25,
+            "concept_score": 0.25,
+            "participation_score": 0.25
+        },
+        "Academic Focus": {
+            "quiz_score": 0.3,
+            "assignment_score": 0.3,
+            "concept_score": 0.3,
+            "participation_score": 0.1
+        },
+        "Engagement Focus": {
+            "quiz_score": 0.2,
+            "assignment_score": 0.2,
+            "concept_score": 0.2,
+            "participation_score": 0.4
+        }
+    },
+    "ranking_correlation": {
+        "Equal Weight_rank": {
+            "Equal Weight_rank": 1.0,
+            "Academic Focus_rank": 0.9808895128895129,
+            "Engagement Focus_rank": 0.9792538272538273
+        },
+        "Academic Focus_rank": {
+            "Equal Weight_rank": 0.9808895128895129,
+            "Academic Focus_rank": 1.0,
+            "Engagement Focus_rank": 0.9221678981678981
+        },
+        "Engagement Focus_rank": {
+            "Equal Weight_rank": 0.9792538272538273,
+            "Academic Focus_rank": 0.9221678981678981,
+            "Engagement Focus_rank": 1.0
+        }
+    },
+    "classification_agreement": {
+        "Equal Weight vs Academic Focus": 0.909,
+        "Equal Weight vs Engagement Focus": 0.895,
+        "Academic Focus vs Engagement Focus": 0.804
+    },
+    "monte_carlo_summary": [
+        {
+            "scenario": "Academic Focus",
+            "average_score": 63.16876264397453,
+            "average_score_std": 12.791458664614865,
+            "average_ranking_correlation": 1.0,
+            "ranking_correlation_std": 0.0
+        },
+        {
+            "scenario": "Engagement Focus",
+            "average_score": 62.20088404162691,
+            "average_score_std": 12.087440311290965,
+            "average_ranking_correlation": 0.9213486040686041,
+            "ranking_correlation_std": 0.003418717592625795
+        },
+        {
+            "scenario": "Equal Weight",
+            "average_score": 62.68482334280072,
+            "average_score_std": 12.225720369334162,
+            "average_ranking_correlation": 0.9810686958686959,
+            "ranking_correlation_std": 0.0009142551174484748
+        }
+    ],
+    "measurement_noise_experiment": [
+        {
+            "noise_level": 0,
+            "mean_ranking_correlation": 1.0,
+            "ranking_correlation_std": 0.0
+        },
+        {
+            "noise_level": 2,
+            "mean_ranking_correlation": 0.9962655558655559,
+            "ranking_correlation_std": 0.00020251974078864103
+        },
+        {
+            "noise_level": 5,
+            "mean_ranking_correlation": 0.9781356025356028,
+            "ranking_correlation_std": 0.001230889832052349
+        },
+        {
+            "noise_level": 8,
+            "mean_ranking_correlation": 0.9469728713728716,
+            "ranking_correlation_std": 0.002387614658785967
+        },
+        {
+            "noise_level": 12,
+            "mean_ranking_correlation": 0.8918109554109556,
+            "ranking_correlation_std": 0.005878121109162131
+        },
+        {
+            "noise_level": 16,
+            "mean_ranking_correlation": 0.8291412591412592,
+            "ranking_correlation_std": 0.007269599725452598
+        },
+        {
+            "noise_level": 20,
+            "mean_ranking_correlation": 0.7620905733656479,
+            "ranking_correlation_std": 0.011033122738854423
+        }
+    ],
+    "limitations": [
+        "All student agents are synthetic.",
+        "Latent ability and engagement are simulation assumptions.",
+        "Scoring thresholds are illustrative.",
+        "Ranking stability does not establish fairness.",
+        "The experiment does not model real classroom dynamics.",
+        "No real educational intervention was evaluated."
+    ]
+}

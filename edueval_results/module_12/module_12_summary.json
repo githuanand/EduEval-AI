@@ -1,0 +1,46 @@
+{
+    "module": 12,
+    "title": "Feature Engineering and Feature Selection",
+    "number_of_samples": 100,
+    "number_of_engineered_features": 14,
+    "target": "simulated_future_score",
+    "target_type": "synthetic future-performance proxy",
+    "training_samples": 80,
+    "testing_samples": 20,
+    "mutual_information_top_features": [
+        "mean_assessment_score",
+        "academic_average",
+        "highest_assessment_score",
+        "lowest_assessment_score",
+        "participation_score",
+        "concept_score",
+        "engagement_score",
+        "quiz_score"
+    ],
+    "f_regression_top_features": [
+        "mean_assessment_score",
+        "academic_average",
+        "highest_assessment_score",
+        "lowest_assessment_score",
+        "concept_score",
+        "quiz_score",
+        "participation_score",
+        "engagement_score"
+    ],
+    "features_selected_by_both_methods": [
+        "academic_average",
+        "concept_score",
+        "engagement_score",
+        "highest_assessment_score",
+        "lowest_assessment_score",
+        "mean_assessment_score",
+        "participation_score",
+        "quiz_score"
+    ],
+    "limitations": [
+        "The outcome is synthetically generated.",
+        "Feature rankings do not establish causality.",
+        "Correlated features may contain overlapping information.",
+        "Results do not demonstrate real-world predictive validity."
+    ]
+}

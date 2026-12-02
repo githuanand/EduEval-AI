@@ -1,0 +1,36 @@
+{
+    "application": "EduEval AI",
+    "version": "1.0.0",
+    "endpoints": [
+        {
+            "method": "GET",
+            "path": "/",
+            "purpose": "Application information"
+        },
+        {
+            "method": "GET",
+            "path": "/health",
+            "purpose": "Application health check"
+        },
+        {
+            "method": "POST",
+            "path": "/evaluate",
+            "purpose": "Weighted student assessment scoring"
+        },
+        {
+            "method": "POST",
+            "path": "/predict",
+            "purpose": "Synthetic future-score prediction"
+        },
+        {
+            "method": "GET",
+            "path": "/data/summary",
+            "purpose": "Assessment dataset summary"
+        },
+        {
+            "method": "GET",
+            "path": "/model/info",
+            "purpose": "Trained model information"
+        }
+    ]
+}

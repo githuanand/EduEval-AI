@@ -1,0 +1,8 @@
+{
+    "accuracy": 0.0,
+    "macro_precision": 0.0,
+    "macro_recall": 0.0,
+    "macro_f1": 0.0,
+    "training_samples": 22,
+    "testing_samples": 8
+}

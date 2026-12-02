@@ -1,0 +1,16 @@
+
+# Google Colab configuration
+.config/
+
+# Default Colab sample files
+sample_data/
+
+# Duplicate results archive
+EduEval_AI_Results.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/

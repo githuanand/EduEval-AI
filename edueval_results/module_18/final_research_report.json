@@ -1,0 +1,473 @@
+{
+    "project": "EduEval AI",
+    "subtitle": "A Modular Educational Evaluation, Analytics and Predictive Modelling Framework",
+    "author": "Anand Mohan Jha",
+    "generated_at_utc": "2026-12-02T06:41:52.582663+00:00",
+    "data_type": "Synthetic",
+    "environment": {
+        "platform": "Google Colab",
+        "language": "Python"
+    },
+    "project_modules": {
+        "Phase 1: Data Foundation and Assessment Framework": {
+            "1.1": "Project Foundation and Configuration",
+            "1.2": "Synthetic Student Dataset Generation",
+            "1.3": "Dataset Inspection",
+            "1.4": "Data Quality Assessment",
+            "1.5": "Data Cleaning and Preprocessing",
+            "1.6": "Exploratory Data Analysis (EDA)",
+            "1.7": "Statistical Analysis and Student Performance Profiling",
+            "1.8": "Weighted Assessment Scoring Framework",
+            "1.9": "Scoring Sensitivity Analysis"
+        },
+        "Phase 2: Statistical Reliability and NLP": {
+            "10": "Statistical Reliability and Agreement Analysis",
+            "11": "Natural Language Processing Feedback Analysis"
+        },
+        "Phase 3: Machine Learning and Predictive Modelling": {
+            "12": "Feature Engineering and Feature Selection",
+            "13": "Scikit-learn Machine Learning Pipeline",
+            "14": "Model Evaluation and Benchmarking",
+            "15": "PyTorch Deep Learning Implementation"
+        },
+        "Phase 4: Simulation and API Engineering": {
+            "16": "Student Simulation Engine and Monte Carlo Experiments",
+            "17": "FastAPI Integration and Model Serving"
+        },
+        "Phase 5: Research Documentation": {
+            "18": "Final Research Report and GitHub Preparation"
+        }
+    },
+    "module_summary_status": {
+        "12": "Available",
+        "13": "Available",
+        "14": "Available",
+        "15": "Available",
+        "16": "Available",
+        "17": "Available"
+    },
+    "module_summaries": {
+        "12": {
+            "module": 12,
+            "title": "Feature Engineering and Feature Selection",
+            "number_of_samples": 100,
+            "number_of_engineered_features": 14,
+            "target": "simulated_future_score",
+            "target_type": "synthetic future-performance proxy",
+            "training_samples": 80,
+            "testing_samples": 20,
+            "mutual_information_top_features": [
+                "mean_assessment_score",
+                "academic_average",
+                "highest_assessment_score",
+                "lowest_assessment_score",
+                "participation_score",
+                "concept_score",
+                "engagement_score",
+                "quiz_score"
+            ],
+            "f_regression_top_features": [
+                "mean_assessment_score",
+                "academic_average",
+                "highest_assessment_score",
+                "lowest_assessment_score",
+                "concept_score",
+                "quiz_score",
+                "participation_score",
+                "engagement_score"
+            ],
+            "features_selected_by_both_methods": [
+                "academic_average",
+                "concept_score",
+                "engagement_score",
+                "highest_assessment_score",
+                "lowest_assessment_score",
+                "mean_assessment_score",
+                "participation_score",
+                "quiz_score"
+            ],
+            "limitations": [
+                "The outcome is synthetically generated.",
+                "Feature rankings do not establish causality.",
+                "Correlated features may contain overlapping information.",
+                "Results do not demonstrate real-world predictive validity."
+            ]
+        },
+        "13": {
+            "module": 13,
+            "title": "Scikit-learn Machine Learning Pipeline",
+            "target": "simulated_future_score",
+            "target_type": "synthetic",
+            "best_model": "Linear Regression",
+            "cross_validation_folds": 5,
+            "training_samples": 80,
+            "testing_samples": 20,
+            "test_metrics": {
+                "mae": 5.796435057044073,
+                "mse": 54.82547500904419,
+                "rmse": 7.40442266547799,
+                "r2": 0.7133260339995137
+            },
+            "limitations": [
+                "The target variable is synthetically generated.",
+                "The dataset is small.",
+                "Cross-validation estimates may be unstable.",
+                "Results do not demonstrate real-world predictive validity."
+            ]
+        },
+        "14": {
+            "module": 14,
+            "title": "Model Evaluation and Benchmarking",
+            "selected_model": "Linear Regression",
+            "target": "simulated_future_score",
+            "target_type": "synthetic",
+            "test_sample_count": 20,
+            "selected_model_metrics": {
+                "MAE": 5.796435057044073,
+                "MSE": 54.82547500904419,
+                "RMSE": 7.40442266547799,
+                "R2": 0.7133260339995137,
+                "Median Absolute Error": 3.89760622651157,
+                "Explained Variance": 0.7284030918763058
+            },
+            "mean_baseline_rmse": 14.713206679560049,
+            "rmse_improvement_over_mean_baseline_percent": 49.67499045762473,
+            "score_range_error_analysis": [
+                {
+                    "actual_score_band": "Below 40",
+                    "student_count": 0,
+                    "mean_actual_score": null,
+                    "mean_predicted_score": null,
+                    "mean_absolute_error": null,
+                    "maximum_absolute_error": null
+                },
+                {
+                    "actual_score_band": "40 to 60",
+                    "student_count": 5,
+                    "mean_actual_score": 56.119754855368036,
+                    "mean_predicted_score": 61.69983933935938,
+                    "mean_absolute_error": 6.247632317501553,
+                    "maximum_absolute_error": 15.18958610428362
+                },
+                {
+                    "actual_score_band": "60 to 80",
+                    "student_count": 9,
+                    "mean_actual_score": 70.64412587272388,
+                    "mean_predicted_score": 68.18909106245722,
+                    "mean_absolute_error": 4.991560796850105,
+                    "maximum_absolute_error": 9.658420990213415
+                },
+                {
+                    "actual_score_band": "Above 80",
+                    "student_count": 6,
+                    "mean_actual_score": 89.78790475153276,
+                    "mean_predicted_score": 83.16015602124564,
+                    "mean_absolute_error": 6.627748730287124,
+                    "maximum_absolute_error": 18.880474727135066
+                }
+            ],
+            "limitations": [
+                "The test dataset is small.",
+                "The target is synthetically generated.",
+                "Baseline comparisons do not establish practical usefulness.",
+                "Feature importance does not establish causality.",
+                "Performance across score bands may be unstable with few samples."
+            ]
+        },
+        "15": {
+            "module": 15,
+            "title": "PyTorch Deep Learning Implementation",
+            "framework": "PyTorch",
+            "model_architecture": "64-32-1 feed-forward neural network",
+            "task": "Regression",
+            "target": "simulated_future_score",
+            "target_type": "synthetic",
+            "device": "cpu",
+            "input_features": 14,
+            "training_samples": 64,
+            "validation_samples": 16,
+            "testing_samples": 20,
+            "epochs_configured": 200,
+            "best_epoch": 198,
+            "best_validation_loss": 102.77597045898438,
+            "test_metrics": {
+                "mae": 8.929055283200821,
+                "mse": 119.89404857168124,
+                "rmse": 10.94961408323057,
+                "r2": 0.3730924830431668
+            },
+            "limitations": [
+                "The target variable is synthetically generated.",
+                "The dataset is too small to justify a complex neural network.",
+                "Neural network performance may be unstable across random splits.",
+                "Deep learning is not necessarily superior to simpler models.",
+                "Results do not establish real-world predictive validity."
+            ]
+        },
+        "16": {
+            "module": 16,
+            "title": "Student Simulation Engine and Monte Carlo Experiments",
+            "simulation_type": "Synthetic agent-based simulation",
+            "number_of_virtual_students": 1000,
+            "number_of_monte_carlo_runs": 100,
+            "scoring_scenarios": {
+                "Equal Weight": {
+                    "quiz_score": 0.25,
+                    "assignment_score": 0.25,
+                    "concept_score": 0.25,
+                    "participation_score": 0.25
+                },
+                "Academic Focus": {
+                    "quiz_score": 0.3,
+                    "assignment_score": 0.3,
+                    "concept_score": 0.3,
+                    "participation_score": 0.1
+                },
+                "Engagement Focus": {
+                    "quiz_score": 0.2,
+                    "assignment_score": 0.2,
+                    "concept_score": 0.2,
+                    "participation_score": 0.4
+                }
+            },
+            "ranking_correlation": {
+                "Equal Weight_rank": {
+                    "Equal Weight_rank": 1.0,
+                    "Academic Focus_rank": 0.9808895128895129,
+                    "Engagement Focus_rank": 0.9792538272538273
+                },
+                "Academic Focus_rank": {
+                    "Equal Weight_rank": 0.9808895128895129,
+                    "Academic Focus_rank": 1.0,
+                    "Engagement Focus_rank": 0.9221678981678981
+                },
+                "Engagement Focus_rank": {
+                    "Equal Weight_rank": 0.9792538272538273,
+                    "Academic Focus_rank": 0.9221678981678981,
+                    "Engagement Focus_rank": 1.0
+                }
+            },
+            "classification_agreement": {
+                "Equal Weight vs Academic Focus": 0.909,
+                "Equal Weight vs Engagement Focus": 0.895,
+                "Academic Focus vs Engagement Focus": 0.804
+            },
+            "monte_carlo_summary": [
+                {
+                    "scenario": "Academic Focus",
+                    "average_score": 63.16876264397453,
+                    "average_score_std": 12.791458664614865,
+                    "average_ranking_correlation": 1.0,
+                    "ranking_correlation_std": 0.0
+                },
+                {
+                    "scenario": "Engagement Focus",
+                    "average_score": 62.20088404162691,
+                    "average_score_std": 12.087440311290965,
+                    "average_ranking_correlation": 0.9213486040686041,
+                    "ranking_correlation_std": 0.003418717592625795
+                },
+                {
+                    "scenario": "Equal Weight",
+                    "average_score": 62.68482334280072,
+                    "average_score_std": 12.225720369334162,
+                    "average_ranking_correlation": 0.9810686958686959,
+                    "ranking_correlation_std": 0.0009142551174484748
+                }
+            ],
+            "measurement_noise_experiment": [
+                {
+                    "noise_level": 0,
+                    "mean_ranking_correlation": 1.0,
+                    "ranking_correlation_std": 0.0
+                },
+                {
+                    "noise_level": 2,
+                    "mean_ranking_correlation": 0.9962655558655559,
+                    "ranking_correlation_std": 0.00020251974078864103
+                },
+                {
+                    "noise_level": 5,
+                    "mean_ranking_correlation": 0.9781356025356028,
+                    "ranking_correlation_std": 0.001230889832052349
+                },
+                {
+                    "noise_level": 8,
+                    "mean_ranking_correlation": 0.9469728713728716,
+                    "ranking_correlation_std": 0.002387614658785967
+                },
+                {
+                    "noise_level": 12,
+                    "mean_ranking_correlation": 0.8918109554109556,
+                    "ranking_correlation_std": 0.005878121109162131
+                },
+                {
+                    "noise_level": 16,
+                    "mean_ranking_correlation": 0.8291412591412592,
+                    "ranking_correlation_std": 0.007269599725452598
+                },
+                {
+                    "noise_level": 20,
+                    "mean_ranking_correlation": 0.7620905733656479,
+                    "ranking_correlation_std": 0.011033122738854423
+                }
+            ],
+            "limitations": [
+                "All student agents are synthetic.",
+                "Latent ability and engagement are simulation assumptions.",
+                "Scoring thresholds are illustrative.",
+                "Ranking stability does not establish fairness.",
+                "The experiment does not model real classroom dynamics.",
+                "No real educational intervention was evaluated."
+            ]
+        },
+        "17": {
+            "module": 17,
+            "title": "FastAPI Integration and Model Serving",
+            "framework": "FastAPI",
+            "model": "Linear Regression",
+            "target": "simulated_future_score",
+            "api_testing_method": "FastAPI TestClient",
+            "public_deployment": false,
+            "endpoints": [
+                {
+                    "method": "GET",
+                    "path": "/",
+                    "purpose": "Application information"
+                },
+                {
+                    "method": "GET",
+                    "path": "/health",
+                    "purpose": "Application health check"
+                },
+                {
+                    "method": "POST",
+                    "path": "/evaluate",
+                    "purpose": "Weighted student assessment scoring"
+                },
+                {
+                    "method": "POST",
+                    "path": "/predict",
+                    "purpose": "Synthetic future-score prediction"
+                },
+                {
+                    "method": "GET",
+                    "path": "/data/summary",
+                    "purpose": "Assessment dataset summary"
+                },
+                {
+                    "method": "GET",
+                    "path": "/model/info",
+                    "purpose": "Trained model information"
+                }
+            ],
+            "test_results": {
+                "root_endpoint": 200,
+                "health_endpoint": 200,
+                "evaluation_endpoint": 200,
+                "prediction_endpoint": 200,
+                "summary_endpoint": 200,
+                "model_information_endpoint": 200,
+                "invalid_score_validation": 422,
+                "invalid_weight_validation": 422
+            },
+            "limitations": [
+                "The prediction model was trained on synthetic data.",
+                "The API is tested locally inside the notebook.",
+                "No authentication or authorization is implemented.",
+                "No persistent database integration is implemented.",
+                "The prototype is not production-ready."
+            ]
+        }
+    },
+    "module_10_reliability_results": [
+        {
+            "Metric": "Cronbach's Alpha",
+            "Result": 0.222298152996119
+        },
+        {
+            "Metric": "Split-Half Correlation",
+            "Result": 0.1020404952819738
+        },
+        {
+            "Metric": "Spearman-Brown Reliability",
+            "Result": 0.1851846564964298
+        },
+        {
+            "Metric": "Percentage Agreement",
+            "Result": 94.0
+        },
+        {
+            "Metric": "Cohen's Kappa",
+            "Result": 0.8051948051948052
+        },
+        {
+            "Metric": "Spearman Rank Correlation",
+            "Result": 0.1143619498098183
+        }
+    ],
+    "module_11_nlp_metrics": {
+        "accuracy": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "macro_f1": 0.0,
+        "training_samples": 22,
+        "testing_samples": 8
+    },
+    "research_methodology": {
+        "data_generation": "Synthetic student assessment records were generated for controlled experimentation.",
+        "data_inspection": "Dataset structure, variable types, descriptive statistics, and data quality were inspected.",
+        "data_preprocessing": "Data cleaning and preprocessing were performed before downstream analysis.",
+        "exploratory_analysis": "Exploratory data analysis and statistical profiling were used to examine assessment patterns.",
+        "assessment_scoring": "A weighted scoring framework combined quiz, assignment, concept, and participation scores.",
+        "sensitivity_analysis": "Alternative scoring weights were explored to examine their effect on student scores and rankings.",
+        "reliability_analysis": "Internal consistency, split-half reliability, percentage agreement, Cohen's Kappa, and rank correlation were examined.",
+        "nlp_analysis": "Text preprocessing, token analysis, TF-IDF features, and Logistic Regression were used to demonstrate feedback classification.",
+        "feature_engineering": "Assessment-derived features were created and evaluated using mutual information and F-regression.",
+        "machine_learning": "Scikit-learn regression pipelines were compared using cross-validation and held-out test evaluation.",
+        "deep_learning": "A feed-forward neural network was implemented using PyTorch, with validation-based early stopping.",
+        "simulation": "A synthetic student population was used to compare scoring strategies through repeated Monte Carlo runs and measurement-noise experiments.",
+        "api_engineering": "FastAPI endpoints were implemented and tested using TestClient inside Google Colab."
+    },
+    "experimental_findings": [
+        "Module 10 — Cronbach's Alpha: 0.222298152996119.",
+        "Module 10 — Split-Half Correlation: 0.1020404952819738.",
+        "Module 10 — Spearman-Brown Reliability: 0.1851846564964298.",
+        "Module 10 — Percentage Agreement: 94.0.",
+        "Module 10 — Cohen's Kappa: 0.8051948051948052.",
+        "Module 10 — Spearman Rank Correlation: 0.1143619498098183.",
+        "Module 11 — NLP accuracy: 0.0.",
+        "Module 11 — NLP macro F1: 0.0.",
+        "Module 13 — Lowest recorded cross-validation RMSE: Linear Regression (6.2679).",
+        "Module 14 — Model benchmarking was performed using held-out test data and baseline comparisons.",
+        "Module 15 — A PyTorch feed-forward neural network was trained and evaluated independently.",
+        "Module 16 — Monte Carlo experiments were performed to compare alternative synthetic scoring strategies.",
+        "Module 16 — Measurement noise experiments examined ranking stability under different synthetic noise conditions."
+    ],
+    "limitations": [
+        "The student assessment dataset is synthetic.",
+        "The prediction target is generated using an artificial formula and random noise, rather than observed future outcomes.",
+        "Predictive metrics on this synthetic target do not establish generalization to real student populations.",
+        "The NLP feedback corpus contains only 30 synthetic examples.",
+        "The recorded NLP test accuracy and macro F1 are both zero; the small test set makes performance estimates highly uncertain.",
+        "The evaluator outputs in Module 10 are simulated and do not represent independent human raters.",
+        "Low internal consistency requires interpretation in light of the assessment components and intended constructs.",
+        "The PyTorch model did not outperform the selected Scikit-learn model in the recorded test experiment.",
+        "The simulation uses assumed latent ability and engagement variables rather than observed classroom behaviour.",
+        "Ranking stability does not independently establish fairness.",
+        "The API was tested locally using TestClient and was not publicly deployed or production-hardened."
+    ],
+    "future_research": [
+        "Evaluate the scoring framework using appropriately governed real educational assessment datasets.",
+        "Validate assessment rubrics with education-domain experts.",
+        "Conduct inter-rater reliability studies using independent human evaluators.",
+        "Build a larger, diverse, independently labelled feedback corpus.",
+        "Evaluate NLP models using stratified evaluation and appropriate baselines.",
+        "Validate predictive models against genuinely observed future student outcomes.",
+        "Perform external and temporal validation.",
+        "Investigate fairness using clearly defined metrics and appropriate data.",
+        "Extend the simulation engine to examine learning trajectories and interventions.",
+        "Strengthen API security, authentication, persistence, monitoring, and deployment."
+    ],
+    "report_path": "edueval_results/module_18/final_research_report.md"
+}

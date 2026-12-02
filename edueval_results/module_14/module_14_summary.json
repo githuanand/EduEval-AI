@@ -1,0 +1,59 @@
+{
+    "module": 14,
+    "title": "Model Evaluation and Benchmarking",
+    "selected_model": "Linear Regression",
+    "target": "simulated_future_score",
+    "target_type": "synthetic",
+    "test_sample_count": 20,
+    "selected_model_metrics": {
+        "MAE": 5.796435057044073,
+        "MSE": 54.82547500904419,
+        "RMSE": 7.40442266547799,
+        "R2": 0.7133260339995137,
+        "Median Absolute Error": 3.89760622651157,
+        "Explained Variance": 0.7284030918763058
+    },
+    "mean_baseline_rmse": 14.713206679560049,
+    "rmse_improvement_over_mean_baseline_percent": 49.67499045762473,
+    "score_range_error_analysis": [
+        {
+            "actual_score_band": "Below 40",
+            "student_count": 0,
+            "mean_actual_score": NaN,
+            "mean_predicted_score": NaN,
+            "mean_absolute_error": NaN,
+            "maximum_absolute_error": NaN
+        },
+        {
+            "actual_score_band": "40 to 60",
+            "student_count": 5,
+            "mean_actual_score": 56.119754855368036,
+            "mean_predicted_score": 61.69983933935938,
+            "mean_absolute_error": 6.247632317501553,
+            "maximum_absolute_error": 15.18958610428362
+        },
+        {
+            "actual_score_band": "60 to 80",
+            "student_count": 9,
+            "mean_actual_score": 70.64412587272388,
+            "mean_predicted_score": 68.18909106245722,
+            "mean_absolute_error": 4.991560796850105,
+            "maximum_absolute_error": 9.658420990213415
+        },
+        {
+            "actual_score_band": "Above 80",
+            "student_count": 6,
+            "mean_actual_score": 89.78790475153276,
+            "mean_predicted_score": 83.16015602124564,
+            "mean_absolute_error": 6.627748730287124,
+            "maximum_absolute_error": 18.880474727135066
+        }
+    ],
+    "limitations": [
+        "The test dataset is small.",
+        "The target is synthetically generated.",
+        "Baseline comparisons do not establish practical usefulness.",
+        "Feature importance does not establish causality.",
+        "Performance across score bands may be unstable with few samples."
+    ]
+}

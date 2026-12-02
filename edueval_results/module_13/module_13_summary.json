@@ -1,0 +1,22 @@
+{
+    "module": 13,
+    "title": "Scikit-learn Machine Learning Pipeline",
+    "target": "simulated_future_score",
+    "target_type": "synthetic",
+    "best_model": "Linear Regression",
+    "cross_validation_folds": 5,
+    "training_samples": 80,
+    "testing_samples": 20,
+    "test_metrics": {
+        "mae": 5.796435057044073,
+        "mse": 54.82547500904419,
+        "rmse": 7.40442266547799,
+        "r2": 0.7133260339995137
+    },
+    "limitations": [
+        "The target variable is synthetically generated.",
+        "The dataset is small.",
+        "Cross-validation estimates may be unstable.",
+        "Results do not demonstrate real-world predictive validity."
+    ]
+}
